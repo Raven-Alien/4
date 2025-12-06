@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خريطة المفاهيم</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1a1a2e;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            border-radius: 10px;
+        }
+
+        .back-btn {
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.4);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 60px;
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf, #ff006e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: glow 2s ease-in-out infinite alternate;
+            font-weight: 700;
+        }
+
+        @keyframes glow {
+            from { filter: brightness(1); }
+            to { filter: brightness(1.2); }
+        }
+
+        .concept-map {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .main-topic {
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            color: white;
+            padding: 35px 70px;
+            border-radius: 20px;
+            font-size: 2.5em;
+            font-weight: 700;
+            box-shadow: 0 20px 50px rgba(0, 212, 255, 0.3);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .connector {
+            width: 4px;
+            height: 40px;
+            background: linear-gradient(180deg, #00d4ff, #7b2cbf);
+            box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+        }
+
+        .branches-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            width: 100%;
+        }
+
+        .branch {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .branch:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 212, 255, 0.2);
+            border-color: rgba(0, 212, 255, 0.5);
+        }
+
+        .branch-title {
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            color: white;
+            padding: 25px;
+            font-size: 1.6em;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .branch-items {
+            list-style: none;
+            padding: 25px;
+        }
+
+        .branch-item {
+            background: rgba(255, 255, 255, 0.05);
+            color: #d0d0d0;
+            padding: 18px 25px;
+            margin: 12px 0;
+            border-radius: 10px;
+            font-size: 1.2em;
+            border-right: 4px solid #00d4ff;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .branch-item:hover {
+            background: rgba(0, 212, 255, 0.1);
+            transform: translateX(-5px);
+            color: #00d4ff;
+        }
+
+        @media (max-width: 1024px) {
+            .branches-container {
+                grid-template-columns: 1fr;
+            }
+
+            .main-topic {
+                font-size: 2em;
+                padding: 30px 50px;
+            }
+
+            h1 {
+                font-size: 2.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="back-btn" onclick="location.href='index.html'">العودة للرئيسية</button>
+        
+        <h1>خريطة المفاهيم</h1>
+
+        <div class="concept-map">
+            <div class="main-topic">مهارات الكتابة</div>
+            
+            <div class="connector"></div>
+
+            <div class="branches-container">
+                <div class="branch">
+                    <div class="branch-title">خطوات بناء الموضوع</div>
+                    <ul class="branch-items">
+                        <li class="branch-item">1- اختيار الموضوع</li>
+                        <li class="branch-item">2- تحديد الهدف</li>
+                        <li class="branch-item">3- جمع المعلومات وتصنيفها</li>
+                        <li class="branch-item">4- تخطيط الموضوع</li>
+                        <li class="branch-item">5- الكتابة الأولى</li>
+                        <li class="branch-item">6- المراجعة</li>
+                        <li class="branch-item">7- الكتابة النهائية</li>
+                    </ul>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">مكونات التصميم</div>
+                    <ul class="branch-items">
+                        <li class="branch-item">1- تحديد العناصر الفنية للفن التعبيري</li>
+                        <li class="branch-item">2- تحديد الأفكار الرئيسة</li>
+                        <li class="branch-item">3- تحديد الأفكار الجزئية</li>
+                        <li class="branch-item">4- اختيار أسلوب العرض ووسائل الإقناع والتأثير</li>
+                    </ul>
+                </div>
+
+                <div class="branch">
+                    <div class="branch-title">مهارات بناء الموضوع</div>
+                    <ul class="branch-items">
+                        <li class="branch-item">1- اختيار العنوان</li>
+                        <li class="branch-item">2- بناء المقدمة</li>
+                        <li class="branch-item">3- الكتابة في فقرات</li>
+                        <li class="branch-item">4- تسلسل الأفكار</li>
+                        <li class="branch-item">5- بناء الخاتمة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تخطيط الموضوع</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1a1a2e;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            border-radius: 10px;
+        }
+
+        .back-btn {
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 212, 255, 0.3);
+        }
+
+        .back-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 212, 255, 0.4);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            padding: 50px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 700;
+            background: linear-gradient(45deg, #00d4ff, #7b2cbf, #ff006e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: brightness(1); }
+            to { filter: brightness(1.2); }
+        }
+
+        .topic-title {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .topic-title h2 {
+            color: #d0d0d0;
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+
+        .topic-title p {
+            color: #00d4ff;
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+
+        .design-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .design-table th {
+            background: linear-gradient(135deg, #00d4ff, #7b2cbf);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: 700;
+        }
+
+        .design-table td {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: #d0d0d0;
+        }
+
+        .design-table tr:hover td {
+            background: rgba(0, 212, 255, 0.05);
+        }
+
+        .section-label {
+            background: linear-gradient(135deg, #7b2cbf, #ff006e);
+            color: white;
+            font-weight: 700;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .content-cell {
+            text-align: right;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .design-table {
+                font-size: 0.9em;
+            }
+
+            .design-table th,
+            .design-table td {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="back-btn" onclick="location.href='index.html'">العودة للرئيسية</button>
+
+    <div class="container">
+        <h1>تصميم مخطط الموضوع</h1>
+
+        <div class="topic-title">
+            <h2>الموضوع:</h2>
+            <p>البرمجة والذكاء الاصطناعي في 2026</p>
+        </div>
+
+        <table class="design-table">
+            <thead>
+                <tr>
+                    <th style="width: 15%;">العنصر</th>
+                    <th style="width: 25%;">الأفكار الرئيسة</th>
+                    <th style="width: 35%;">الأفكار الجزئية</th>
+                    <th style="width: 25%;">أسلوب العرض</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="section-label">مقدمة</td>
+                    <td class="content-cell">التحول الرقمي في عصرنا الحالي</td>
+                    <td class="content-cell">
+                        - انتشار الذكاء الاصطناعي في حياتنا اليومية<br>
+                        - أهمية تعلم البرمجة في العصر الحديث<br>
+                        - التطور السريع للتقنيات الحديثة
+                    </td>
+                    <td class="content-cell">أسلوب وصفي مع طرح أسئلة تشويقية</td>
+                </tr>
+                <tr>
+                    <td class="section-label">العرض</td>
+                    <td class="content-cell">تطبيقات البرمجة والذكاء الاصطناعي</td>
+                    <td class="content-cell">
+                        - استخدام الذكاء الاصطناعي في التعليم والترجمة<br>
+                        - دور البرمجة في تطوير التطبيقات الذكية<br>
+                        - تسهيل المهام اليومية عبر البرامج الحديثة<br>
+                        - فرص العمل المستقبلية في مجال التقنية
+                    </td>
+                    <td class="content-cell">أسلوب سردي مع ذكر أمثلة واقعية وشواهد من الحياة</td>
+                </tr>
+                <tr>
+                    <td class="section-label">الخاتمة</td>
+                    <td class="content-cell">أهمية مواكبة التطور التقني</td>
+                    <td class="content-cell">
+                        - ضرورة تعلم أساسيات البرمجة<br>
+                        - التكيف مع التغيرات التقنية<br>
+                        - الاستفادة من الذكاء الاصطناعي بشكل إيجابي
+                    </td>
+                    <td class="content-cell">أسلوب تحفيزي مع دعوة للعمل</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
